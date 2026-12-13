@@ -1,0 +1,94 @@
+1. Print Hello World
+
+#include <stdio.h>
+
+int main(void)
+{
+    printf("Hello World.\n");
+    return 0;
+}
+
+Output:
+
+Hello World.
+
+2. Find Sum of Two Numbers
+
+#include <stdio.h>
+
+int main(void)
+{
+    int a, b, sum;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    sum = a + b;
+    printf("Sum = %d\n", sum);
+
+    return 0;
+}
+
+Output:
+
+Enter two numbers: 10 20
+Sum = 30
+
+3. Check Even or Odd
+
+#include <stdio.h>
+
+int main(void)
+{
+    int number;
+
+    printf("Enter an integer: ");
+    scanf("%d", &number);
+
+    if (number % 2 == 0)
+        printf("%d is even.\n", number);
+    else
+        printf("%d is odd.\n", number);
+
+    return 0;
+}
+
+Output:
+
+Enter an integer: 7
+7 is odd.
+
+4. Print Fibonacci Series up to n Terms
+
+#include <stdio.h>
+
+int main(void)
+{
+    int n, i;
+    int first = 0, second = 1, next;
+
+    printf("Enter the number of terms: ");
+    scanf("%d", &n);
+
+    if (n <= 0) {
+        printf("Enter a positive number of terms.\n");
+    } else {    
+        printf("Fibonacci series: ");
+        for (i = 1; i <= n; i++) {
+            printf("%d ", first);
+            next = first + second;
+            first = second;
+            second = next;
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+Output:
+
+Enter the number of terms: 7
+Fibonacci series: 0 1 1 2 3 5 8
+
+
